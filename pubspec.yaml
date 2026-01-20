@@ -1,0 +1,24 @@
+name: flutter_application_4
+description: "Приложение для любимых фильмов"
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.4.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  sqflite: ^2.3.0
+  sqflite_common_ffi: ^2.3.0
+  path_provider: ^2.1.5
+  path: ^1.9.0
+  shared_preferences: ^2.2.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
